@@ -105,6 +105,7 @@
 19. https://www.questionpunk.com (опросы и интервью с ИИ: участники отвечают голосом или текстом, а ИИ задаёт уточняющие вопросы; результаты можно сравнивать по группам; есть бесплатный тариф)
 20. https://yasna.bot/ **[T:14D]** (Личный ИИ-помощник для дома и работы. Скажите или напишите, что нужно: Ясна запомнит и напомнит сама. Telegram, MAX, браузер. Интерфейс на русском. В Telegram и MAX отдельная регистрация не нужна, в браузере нужен вход. 14 дней бесплатно, без карты, дальше от 490 ₽ в месяц)
 
+21. https://sebaioffical.lovable.app (Seb AI — free AI chat; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API, tools+reasoning, trained by Seb AI Inc; Studio: https://sebaioffical.lovable.app/webstudio)
 ## Голос и звуки:
 1. https://voice.headliner.app/ (озвучка голосом известных людей)
 2. https://imaginarysoundscape.net/ (озвучка фотографий)
